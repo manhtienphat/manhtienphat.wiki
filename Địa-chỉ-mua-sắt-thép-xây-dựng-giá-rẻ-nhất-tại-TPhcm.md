@@ -42,4 +42,4 @@
         <p>Hỗ trợ 24/24h</p>
     
     Nguồn: manhtienphat.vn<br />`
-<a href="https://github.com/manhtienphat/manhtienphat/wiki/Gi%C3%A1-t%C3%B4n,-b%E1%BA%A3ng-b%C3%A1o-gi%C3%A1-t%C3%B4n-m%C3%A0u/>Giá tôn, bảng báo giá tôn màu</a>
+<a href="https://github.com/manhtienphat/manhtienphat/wiki/Gi%C3%A1-t%C3%B4n,-b%E1%BA%A3ng-b%C3%A1o-gi%C3%A1-t%C3%B4n-m%C3%A0u/">Giá tôn, bảng báo giá tôn màu</a>
