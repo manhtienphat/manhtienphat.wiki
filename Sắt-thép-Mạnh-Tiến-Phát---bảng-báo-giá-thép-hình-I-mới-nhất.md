@@ -39,3 +39,10 @@
 <p><strong><a href="http://manhtienphat.vn/bang-bao-gia-thep-hop/">bảng báo giá thép hộp</a></strong>, </p>
 <p><a href="http://manhtienphat.vn/bang-bao-gia-thep-ong/"><strong>bảng báo giá thép ống</strong></a>, </p>
 <p><a href="http://manhtienphat.vn/bang-bao-gia-thep-tam/"><strong>bảng báo giá thép tấm</strong></a>.</p>
+<p><a href="https://www.facebook.com/Công-ty-TNHH-Thép-Mạnh-Tiến-Phát-1555904881137429/"><em><strong>Facebook sắt thép xây dựng </strong></em></a></p>
+<p><strong><a href="https://twitter.com/manhtienphat"><em>Twitter sắt thép xây dựng</em></a></strong></p>
+<p><a href="https://medium.com/@manhtienphat24h"><em><strong>Medium sắt thép xây dựng</strong></em></a></p>
+<p><a href="https://www.linkedin.com/in/manh-tien-phat/"><em><strong>Linkedin sắt thép xây dựng</strong></em></a></p>
+<p><strong><a href="https://manhtienphat.blogspot.com/"><em>Blogger sắt thép xây dựng</em></a></strong></p>
+<p><a href="https://www.behance.net/manhtienph8d53?"><em><strong>behance sắt thép xây dựng</strong></em></a></p>
+<p><a href="https://manhtienphat.tumblr.com/"><em><strong>Tumblr sắt thép xây dựng</strong></em></a></p>
